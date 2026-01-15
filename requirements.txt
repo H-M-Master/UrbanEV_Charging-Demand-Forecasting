@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+torch
+jupyter
+
+# Optional (graph models)
+# torch-geometric
+# torch-scatter
+# torch-sparse
+# pyg-lib
